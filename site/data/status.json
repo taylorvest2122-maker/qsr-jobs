@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:27:28Z",
+ "updated": "2026-12-09T12:08:02Z",
  "sources": [
   {
    "brand": "Wendy's",
@@ -18,7 +18,7 @@
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 48,
+   "count": 57,
    "scanned": 8000,
    "message": "OK"
   },
@@ -26,14 +26,14 @@
    "brand": "sweetgreen",
    "ok": true,
    "count": 15,
-   "scanned": 63,
+   "scanned": 64,
    "message": "OK"
   },
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 250,
-   "scanned": 637,
+   "count": 269,
+   "scanned": 650,
    "message": "OK"
   },
   {
@@ -45,15 +45,15 @@
   {
    "brand": "Inspire Brands",
    "ok": true,
-   "count": 70,
-   "scanned": 70,
+   "count": 69,
+   "scanned": 69,
    "message": "OK"
   },
   {
    "brand": "Shake Shack",
    "ok": true,
-   "count": 13,
-   "scanned": 412,
+   "count": 11,
+   "scanned": 410,
    "message": "OK"
   },
   {
@@ -74,7 +74,7 @@
    "brand": "Starbucks",
    "ok": false,
    "count": 0,
-   "message": "HTTPError: 429 Client Error: Too Many Requests for url: https://starbucks.wd1.myworkdayjobs.com/wday/cxs/starbucks/StarbucksExternal/jobs"
+   "message": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://starbucks.wd1.myworkdayjobs.com/wday/cxs/starbucks/StarbucksExternal/jobs"
   }
  ]
 }
