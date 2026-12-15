@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:17:20Z",
+ "updated": "2026-12-15T12:03:39Z",
  "sources": [
   {
    "brand": "Wendy's",
@@ -18,7 +18,7 @@
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 139,
+   "count": 144,
    "scanned": 8000,
    "message": "OK"
   },
@@ -26,14 +26,14 @@
    "brand": "sweetgreen",
    "ok": true,
    "count": 15,
-   "scanned": 62,
+   "scanned": 61,
    "message": "OK"
   },
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 290,
-   "scanned": 672,
+   "count": 294,
+   "scanned": 614,
    "message": "OK"
   },
   {
@@ -45,15 +45,15 @@
   {
    "brand": "Inspire Brands",
    "ok": true,
-   "count": 58,
-   "scanned": 58,
+   "count": 56,
+   "scanned": 56,
    "message": "OK"
   },
   {
    "brand": "Shake Shack",
    "ok": true,
-   "count": 10,
-   "scanned": 410,
+   "count": 9,
+   "scanned": 409,
    "message": "OK"
   },
   {
