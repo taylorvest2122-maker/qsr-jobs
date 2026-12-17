@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:10:55Z",
+ "updated": "2026-12-17T11:08:01Z",
  "sources": [
   {
    "brand": "Wendy's",
@@ -18,7 +18,7 @@
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 150,
+   "count": 139,
    "scanned": 8000,
    "message": "OK"
   },
@@ -32,8 +32,8 @@
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 298,
-   "scanned": 689,
+   "count": 279,
+   "scanned": 670,
    "message": "OK"
   },
   {
@@ -66,8 +66,8 @@
   {
    "brand": "Restaurant Brands International",
    "ok": true,
-   "count": 109,
-   "scanned": 132,
+   "count": 110,
+   "scanned": 133,
    "message": "OK"
   },
   {
