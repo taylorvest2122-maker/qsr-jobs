@@ -1,39 +1,37 @@
 {
- "updated": "2026-12-17T11:08:01Z",
+ "updated": "2026-12-18T11:08:36Z",
  "sources": [
   {
    "brand": "Wendy's",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "scanned": 0,
-   "message": "Connected, but found 0 postings \u2014 check the settings"
+   "message": "HTTPError: 504 Server Error: Gateway Time-out for url: https://corporatejobs-wendys.icims.com/jobs/search?pr=0&schemaId=&o=&in_iframe=1"
   },
   {
    "brand": "Chick-fil-A",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "scanned": 0,
-   "message": "Connected, but found 0 postings \u2014 check the settings"
+   "message": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-chickfila.icims.com/jobs/search?pr=0&schemaId=&o=&in_iframe=1"
   },
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 139,
+   "count": 150,
    "scanned": 8000,
    "message": "OK"
   },
   {
    "brand": "sweetgreen",
    "ok": true,
-   "count": 15,
-   "scanned": 62,
+   "count": 14,
+   "scanned": 60,
    "message": "OK"
   },
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 279,
-   "scanned": 670,
+   "count": 305,
+   "scanned": 675,
    "message": "OK"
   },
   {
@@ -45,15 +43,15 @@
   {
    "brand": "Inspire Brands",
    "ok": true,
-   "count": 59,
-   "scanned": 59,
+   "count": 66,
+   "scanned": 66,
    "message": "OK"
   },
   {
    "brand": "Shake Shack",
    "ok": true,
    "count": 9,
-   "scanned": 409,
+   "scanned": 408,
    "message": "OK"
   },
   {
@@ -67,7 +65,7 @@
    "brand": "Restaurant Brands International",
    "ok": true,
    "count": 110,
-   "scanned": 133,
+   "scanned": 134,
    "message": "OK"
   },
   {
