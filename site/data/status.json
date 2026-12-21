@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-20T10:58:00Z",
+ "updated": "2026-12-21T20:03:41Z",
  "sources": [
   {
    "brand": "Wendy's",
    "ok": false,
    "count": 0,
-   "message": "HTTPError: 504 Server Error: Gateway Time-out for url: https://corporatejobs-wendys.icims.com/jobs/search?pr=0&schemaId=&o=&in_iframe=1"
+   "message": "ConnectionError: HTTPSConnectionPool(host='corporatejobs-wendys.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&schemaId=&o=&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConnection(host='corporatejobs-wendys.icims.com', port=443): Failed to resolve 'corporatejobs-wendys.i"
   },
   {
    "brand": "Chick-fil-A",
    "ok": false,
    "count": 0,
-   "message": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-chickfila.icims.com/jobs/search?pr=0&schemaId=&o=&in_iframe=1"
+   "message": "ConnectionError: HTTPSConnectionPool(host='careers-chickfila.icims.com', port=443): Max retries exceeded with url: /jobs/search?pr=0&schemaId=&o=&in_iframe=1 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-chickfila.icims.com', port=443): Failed to resolve 'careers-chickfila.icims.com'"
   },
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 118,
+   "count": 63,
    "scanned": 8000,
    "message": "OK"
   },
   {
    "brand": "sweetgreen",
    "ok": true,
-   "count": 14,
-   "scanned": 60,
+   "count": 13,
+   "scanned": 55,
    "message": "OK"
   },
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 312,
-   "scanned": 709,
+   "count": 311,
+   "scanned": 695,
    "message": "OK"
   },
   {
@@ -64,8 +64,8 @@
   {
    "brand": "Restaurant Brands International",
    "ok": true,
-   "count": 106,
-   "scanned": 131,
+   "count": 105,
+   "scanned": 130,
    "message": "OK"
   },
   {
