@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:18:23Z",
+ "updated": "2026-12-30T22:11:38Z",
  "sources": [
   {
    "brand": "Wendy's",
@@ -16,7 +16,7 @@
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 118,
+   "count": 131,
    "scanned": 8000,
    "message": "OK"
   },
@@ -24,14 +24,14 @@
    "brand": "sweetgreen",
    "ok": true,
    "count": 17,
-   "scanned": 56,
+   "scanned": 57,
    "message": "OK"
   },
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 318,
-   "scanned": 709,
+   "count": 349,
+   "scanned": 713,
    "message": "OK"
   },
   {
@@ -43,8 +43,8 @@
   {
    "brand": "Inspire Brands",
    "ok": true,
-   "count": 67,
-   "scanned": 67,
+   "count": 66,
+   "scanned": 66,
    "message": "OK"
   },
   {
@@ -64,8 +64,8 @@
   {
    "brand": "Restaurant Brands International",
    "ok": true,
-   "count": 108,
-   "scanned": 134,
+   "count": 111,
+   "scanned": 137,
    "message": "OK"
   },
   {
