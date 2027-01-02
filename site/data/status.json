@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:29:25Z",
+ "updated": "2027-01-02T17:08:54Z",
  "sources": [
   {
    "brand": "Wendy's",
@@ -16,7 +16,7 @@
   {
    "brand": "Domino's",
    "ok": true,
-   "count": 129,
+   "count": 134,
    "scanned": 8000,
    "message": "OK"
   },
@@ -30,8 +30,8 @@
   {
    "brand": "Chipotle",
    "ok": true,
-   "count": 331,
-   "scanned": 646,
+   "count": 231,
+   "scanned": 615,
    "message": "OK"
   },
   {
@@ -51,7 +51,7 @@
    "brand": "Shake Shack",
    "ok": true,
    "count": 9,
-   "scanned": 408,
+   "scanned": 409,
    "message": "OK"
   },
   {
